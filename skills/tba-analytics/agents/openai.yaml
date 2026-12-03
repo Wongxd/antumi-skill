@@ -1,0 +1,4 @@
+interface:
+  display_name: "TBA Analytics 数据查询"
+  short_description: "通过 TB Analytics 查询指标、事件与看板数据"
+  default_prompt: "使用 $tba-analytics 帮我查询 TB Analytics 中的业务指标。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "表格转 mixs JSON"
+  short_description: "将广告配置表转换为 mixs JSON，保留广告顺序并校验分组与原始 ID"
+  default_prompt: "使用 $table-to-mixs 将下面的广告配置表转换为 mixs JSON。"

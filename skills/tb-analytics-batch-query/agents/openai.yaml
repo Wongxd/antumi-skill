@@ -1,0 +1,4 @@
+interface:
+  display_name: "TB Analytics Batch Query"
+  short_description: "Batch query TB Analytics SQL from a visitor ID spreadsheet."
+  default_prompt: "Use TB Analytics to batch query visitor IDs from a spreadsheet and download the merged result."
