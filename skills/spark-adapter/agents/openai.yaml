@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spark 广告转换脚本"
+  short_description: "读取当前漫画 App 的广告配置，生成并验证双向转换脚本，说明附加参数"
+  default_prompt: "用 $spark-adapter 为当前 App 生成广告转换脚本。"
